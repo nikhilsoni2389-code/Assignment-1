@@ -1,0 +1,154 @@
+body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 2rem;
+    font-family: "Montserrat", sans-serif;
+    color: #111;
+    background: #d9d5ce;
+}
+
+.card {
+    position: relative;
+    width: min(1040px, 100%);
+    height: min(600px, 88vh);
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    border-radius: 24px;
+    overflow: hidden;
+    background: #ffcb05;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.16);
+}
+
+.info {
+    padding: 2rem 2rem 2.5rem 2.75rem;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    display: block;
+    height: 42px;
+    width: auto;
+    margin-bottom: 1.75rem;
+}
+
+.tag {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    margin-bottom: 0.85rem;
+}
+
+h1 {
+    font-size: clamp(3.25rem, 7vw, 4.75rem);
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+}
+
+.text {
+    max-width: 22rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.65;
+    margin-bottom: 2rem;
+}
+
+.count {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.pokeball {
+    position: absolute;
+    left: 1.5rem;
+    bottom: -2.5rem;
+    width: 200px;
+    height: 200px;
+}
+
+.panel {
+    background: #fdf5e6;
+    position: relative;
+}
+
+.menu {
+    position: absolute;
+    top: 2rem;
+    right: 2rem;
+    border: none;
+    background: none;
+    color: #111;
+    cursor: pointer;
+}
+
+.menu svg {
+    width: 29px;
+    height: 29px;
+    display: block;
+}
+
+.hero {
+    position: absolute;
+    left: 60%;
+    top: 52%;
+    transform: translate(-48%, -46%);
+    width: min(48%, 500px);
+    z-index: 3;
+    pointer-events: none;
+}
+
+.dots {
+    position: absolute;
+    right: 1.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    z-index: 4;
+}
+
+.dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background:#ffcb05;
+}
+
+.dots .active {
+    width: 12px;
+    height: 12px;
+    background: #111;
+}
+
+@media (max-width: 768px) {
+    .card {
+        height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .panel {
+        min-height: 220px;
+    }
+
+    .hero {
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        display: block;
+        width: min(70%, 280px);
+        margin: -3rem auto 1rem;
+    }
+
+    .dots {
+        flex-direction: row;
+        top: auto;
+        bottom: 1rem;
+        right: 50%;
+        transform: translateX(50%);
+    }
+}
